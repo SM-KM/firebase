@@ -16,8 +16,9 @@ export default function RootLayout() {
       setUser(curr_user); setIsReady(true)
       SplashScreen.hideAsync();
 
-      if (curr_user) { router.replace("/(app)"); }
-      else router.replace("/(auth)/login")
+      if (curr_user) {
+        router.replace("/(app)");
+      } else { router.replace("/(auth)/login"); }
     })
     return () => unsubscribe();
   }, []);
