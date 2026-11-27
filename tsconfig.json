@@ -3,14 +3,17 @@
   "compilerOptions": {
     "strict": true,
     "paths": {
-      "@/*": [
-        "./src/*"
-      ],
       "@/assets/*": [
         "./assets/*"
       ],
       "@/lib/*": [
-	  "./lib/*"
+        "./lib/*"
+      ],
+      "@/*": [
+        "./src/*"
+      ],
+      "@firebase/auth": [
+        "./node_modules/@firebase/auth/dist/index.rn.d.ts"
       ]
     }
   },
@@ -20,13 +23,4 @@
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
   ]
-  {
-      "compilerOptions": {
-	  "paths": {
-	      "@firebase/auth": ["./node_modules/@firebase/auth/dist/index.rn.d.ts"]
-	  }
-      },
-      "extends": "expo/tsconfig.base"
-  }
 }
-
